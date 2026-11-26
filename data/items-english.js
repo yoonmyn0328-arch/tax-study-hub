@@ -766,5 +766,22 @@ window.STUDY_ITEMS.push(
       a: true,
       why: "맞아. 구체성이 점수를 만든다."
     }
+  },
+  {
+    id: "eng-39",
+    subject: "영어",
+    topic: "어휘 · 혼동 어휘",
+    title: "cred- / compl- 혼동 어휘 4종 세트 (credible·credulous / compliment·complement)",
+    date: "2026-11-26",
+    tags: ["혼동어휘", "credible", "credulous", "compliment", "complement"],
+    analogy: `- \`cred**i**ble\`은 \`incredible\`에서 \`in\`만 뺀 거라 **믿을 수 있는(신뢰할 만한)**!\n- \`cred**ulous**\`는 남의 말을 **잘 믿는(잘 속는 팔랑귀)**!\n- \`compl**i**ment\`는 **i(나)**한테 해 주는 **칭찬**, \`compl**e**ment\`는 \`compl**e**te(완벽하게)\`처럼 빈틈을 채워 **보완하다**!`,
+    principle: `어근 cred-(믿다)에서 파생된 credible은 '신뢰할 수 있는(사물·진술)', credulous는 '잘 속는, 순진한(사람)'을 뜻한다. complement(보완하다, 보완물)와 compliment(칭찬하다, 칭찬)는 철자 한 글자(e/i)로 의미가 갈리는 9급 단골 혼동 어휘다.`,
+    trap: `- \`credible\`을 '잘 믿는'으로, \`credulous\`를 '신뢰할 만한'으로 뒤바꿔 내는 선지.\n- \`compliment\`와 \`complement\`의 e/i 철자 혼동.`,
+    example: `- a **credible** witness (신뢰할 만한 증인) / a **credulous** person (잘 속는 사람)\n- pay a **compliment** (칭찬하다) / **complement** each other (서로 보완하다)`,
+    ox: {
+      q: "어휘 'credulous'는 '신뢰할 만한, 믿을 수 있는'이라는 뜻으로 'credible'과 유의어이다.",
+      a: false,
+      why: "틀려! 'credulous'는 남의 말을 잘 믿고 잘 속는(gullible) 뜻이고, '신뢰할 만한'은 'credible'이야."
+    }
   }
 );
