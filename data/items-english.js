@@ -783,5 +783,45 @@ window.STUDY_ITEMS.push(
       a: false,
       why: "틀려! 'credulous'는 남의 말을 잘 믿고 잘 속는(gullible) 뜻이고, '신뢰할 만한'은 'credible'이야."
     }
+  },
+  {
+    id: "eng-40",
+    subject: "영어",
+    topic: "문법 · 병렬구조와 비교구문",
+    title: "등위접속사 앞뒤 짝 맞추기 & as ~ as 껍데기 벗겨 보어(형용사) 찾기",
+    date: "2026-12-01",
+    tags: ["병렬구조", "원급비교", "형용사보어", "as~as"],
+    analogy: `1) **병렬**: \`and\`나 \`or\`가 나오면 해석하기 전에 앞뒤 **모양(-ing면 -ing)**부터 짝 맞춰!
+2) **비교 짝**: \`as ~ as\`는 원급, \`-er ~ than\`은 비교급! **\`as ~ than\`은 절대 없는 혼종 오답**!
+3) **껍데기 벗기기**: \`were three times as lengthy as ...\`가 헷갈리면 \`three times\`랑 \`as ~ as\`를 손으로 가려 봐! \`aqueducts were lengthy\`(**be동사 + 형용사**)가 딱 남지!`,
+    principle: `전치사 by 등에 걸리는 등위접속사(or, and)는 동일한 문법 형태(예: conquering ... or establishing ...)를 연결한다. 배수사 + as + 원급 + as 구문에서 형용사/부사 선택은 배수사와 as ~ as를 걷어낸 본동사(be동사→형용사 보어, 일반동사→부사)로 판별한다.`,
+    trap: `- \`as + 원급 + than\` 형태의 섞어 낚기 → 무조건 오답.
+- \`were three times as ...\`에서 바로 앞 \`three times\`에 속아 부사를 고르는 함정 → \`were\`의 보어 자리라 형용사가 정답.`,
+    example: `- by **conquering** lands or **establishing** networks (O)\n- aqueducts were three times as **lengthy** as those (O, lengthily X)`,
+    ox: {
+      q: "문장 'The aqueducts were three times as lengthily as those of Rome.'는 어법상 옳다.",
+      a: false,
+      why: "틀려! three times as ~ as를 걷어내면 'were' 뒤 보어 자리이므로 부사 lengthily가 아니라 형용사 lengthy가 와야 해."
+    }
+  },
+  {
+    id: "eng-41",
+    subject: "영어",
+    topic: "어휘 · 독해 필수 어휘",
+    title: "2026-12-01 독해·어휘 핵심 11선 (happen to·end up·fraudulent·posit 등)",
+    date: "2026-12-01",
+    tags: ["기출어휘", "happento", "endup", "fraudulent", "posit", "suppress"],
+    analogy: `- \`happen to\`: 우연히 ~하다 (의문문 "혹시 ~ 아세요?")
+- \`end up + ~ing\`: 결국 ~하게 되다
+- \`landfill\`(쓰레기 매립지) · \`mercury\`(수은) · \`shred\`(파쇄하다)
+- \`fraudulent\`(사기의/부정한) · \`demolition\`(철거) · \`dismantle\`(해체하다)`,
+    principle: `9급 영어 독해 및 주제 추론 지문에서 통념과 역접(However) 논리를 잡을 때 자주 등장하는 필수 동사·명사군이다. posit(가정하다/전제하다), discourse(담론), narrative(서사/이야기), suppress(억압하다), betterment(개선)를 한 세트로 익힌다.`,
+    trap: `- \`rest\`를 '휴식'으로만 해석 → \`the rest (of)\`는 **나머지**!\n- \`originate\`(유래하다)와 \`outset\`(처음/시초, at the outset) 혼동 주의.`,
+    example: `- The rest ends up in **landfills**, where **mercury** can leak out.\n- This **narrative** **posits** that we should not **suppress** negative feelings.`,
+    ox: {
+      q: "숙어 'end up + ~ing'는 '~을 끝마치다'라는 뜻이다.",
+      a: false,
+      why: "틀려! 'end up + ~ing'는 '결국 ~하게 되다'라는 뜻이야(마치다는 finish)."
+    }
   }
 );
