@@ -823,5 +823,58 @@ window.STUDY_ITEMS.push(
       a: false,
       why: "틀려! 'end up + ~ing'는 '결국 ~하게 되다'라는 뜻이야(마치다는 finish)."
     }
+  },
+  {
+    id: "eng-42",
+    subject: "영어",
+    topic: "어휘 · 독해 필수 어휘",
+    title: "2026-12-02 독해 어휘 6선 (intangible goods·contentment·strain·assert·convince·those who)",
+    date: "2026-12-02",
+    tags: ["기출어휘", "intangiblegoods", "contentment", "strain", "assert", "convince", "thosewho"],
+    analogy: `- intangible goods: **무형재**(만질 수 없는 서비스·지식·콘텐츠) ↔ tangible goods **유형재**
+- contentment: **만족·자족** (be content with ~ = ~에 만족하다 / content(s) = 내용·목차)
+- strain: **부담·긴장·압박** (financial strain = 재정적 부담)
+- assert: **단언하다·강하게 주장하다**
+- convince: **납득시키다** (be convinced that ~ = ~라고 확신하다)
+- those who: **~하는 사람들**(항상 복수 취급 → 뒤에 복수 동사)`,
+    principle: `2026-12-02 독해 지문(외상 후 성장, 생활수준 유지)에서 막혔던 어휘군. fail to V(~하지 못하다)와 driven by(~에 떠밀려)까지 함께 묶으면 지문이 한 번에 읽힌다.`,
+    trap: `- fail to convince를 "설득에 실패하다"로만 읽으면 문장이 끊김 → **"납득시키지 못한다"**로 붙여 읽기.
+- content(만족한·내용)와 contentment(만족감), contents(목차·내용물) 혼동.
+- those who 뒤에 **단수 동사**를 쓰게 만드는 어법 선지.`,
+    example: `- The market for **intangible goods** keeps growing.
+- A sense of **contentment** came with a simpler life.
+- He **failed to convince** the board of the plan.
+- **Those who** exercise regularly tend to live longer.`,
+    ox: {
+      q: "어휘 'strain'은 문맥에서 '부담, 압박'의 뜻으로 쓰일 수 있다.",
+      a: true,
+      why: "맞아! financial strain(재정적 부담)처럼 명사로 '부담·긴장·압박'을 뜻해."
+    }
+  },
+  {
+    id: "eng-43",
+    subject: "영어",
+    topic: "구문 · 독해 표현",
+    title: "when it comes to는 전치사 to(~에 관해서라면) · count as(~로 치다) · devote A to B-ing",
+    date: "2026-12-02",
+    tags: ["whenitcomesto", "countas", "accompaniedby", "drivenby", "failto", "devoteto"],
+    analogy: `- when it comes to + **명사/동명사**: ~에 관해서라면 (to는 전치사! to study X)
+- count as ~: **~로 간주되다·~로 치다** (숫자를 세다 X)
+- be accompanied by ~: **~을 동반하다·~와 함께하다**
+- driven by ~: **~에 떠밀려서·~에 이끌려서**
+- fail to V: **V하지 못하다** (don't/can't로 읽기)
+- devote A to B-ing: A를 B에 **쏟다**`,
+    principle: `2026-12-02 독해에서 실제로 막혔던 구문들. what counts as exercise = "무엇이 운동에 해당하는지", being aware of ~ = "~을 인식하는 것"처럼 what절·동명사 주어를 덩어리로 잡으면 해석이 풀린다.`,
+    trap: `- when it comes to 뒤에 **to부정사**를 붙이는 어법 오답.
+- count as를 "숫자를 세다"로 읽어 문장이 산으로 감.
+- devote A **to** B에서 to를 부정사로 보고 **동사원형**을 쓰는 오답 → to는 전치사라 **B-ing**.`,
+    example: `- When it comes to learning a language, consistency matters.
+- Being aware of what counts as exercise can help one achieve better results.
+- Driven by the fear of losing their current standard of living, they devote more time and effort to maintaining their lifestyle.`,
+    ox: {
+      q: "when it comes to 뒤에는 동명사(-ing)가 올 수 있다.",
+      a: true,
+      why: "맞아! 여기서 to는 전치사라서 명사나 동명사가 와. to부정사는 못 와."
+    }
   }
 );
